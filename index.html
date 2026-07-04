@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>علاج طبيعي منزلي | HOME-PHYSIO – أفضل علاج فيزيائي بالكويت</title>
+  
+  <!-- SEO محسن -->
+  <meta name="description" content="HOME-PHYSIO: خدمة علاج طبيعي منزلي احترافية في الكويت. جلسات علاج فيزيائي للظهر، الرقبة، المفاصل، وإعادة التأهيل في منزلك. أخصائيون معتمدون، خدمة 24 ساعة. احجز الآن.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://home-physio-kw.com/">
+  
+  <!-- OG Tags -->
+  <meta property="og:title" content="HOME-PHYSIO – علاج طبيعي منزلي بالكويت | احجز جلسة علاج فيزيائي">
+  <meta property="og:description" content="خدمة علاج طبيعي منزلي للرجال والنساء في جميع مناطق الكويت. أخصائيون معتمدون، خدمة 24 ساعة.">
+  <meta property="og:image" content="https://home-physio-kw.com/images/home-physio-kw.jpg">
+  <meta property="og:url" content="https://home-physio-kw.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_KW">
+  
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "HOME-PHYSIO",
+    "description": "خدمة علاج طبيعي منزلي احترافية للرجال والنساء في الكويت.",
+    "telephone": "+96590947281",
+    "url": "https://home-physio-kw.com/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "الكويت",
+      "addressCountry": "KW"
+    },
+    "priceRange": "$$",
+    "image": "https://home-physio-kw.com/images/home-physio-kw.jpg",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "sameAs": [
+      "https://wa.me/96590947281",
+      "https://instagram.com/homephysio_kw",
+      "https://twitter.com/homephysio_kw",
+      "https://facebook.com/homephysio.kw"
+    ]
+  }
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <style>
+    /* ===== RESET & BASE ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 30%, #a5d6a7 60%, #e8f5e9 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      direction: rtl;
+      position: relative;
+    }
+    
+    /* ===== البطاقة الرئيسية ===== */
+    .landing-card {
+      max-width: 520px;
+      width: 100%;
+      background: rgba(248, 253, 248, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 48px;
+      padding: 32px 28px 28px;
+      box-shadow: 
+        0 30px 60px rgba(46, 125, 50, 0.15),
+        0 10px 25px rgba(0, 0, 0, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(165, 214, 167, 0.4);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      animation: float-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    
+    @keyframes float-in {
+      0% { opacity: 0; transform: translateY(40px) scale(0.96); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    
+    /* خلفيات دائرية متحركة بألوان خضراء */
+    .landing-card::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -20%;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(76, 175, 80, 0.12) 0%, transparent 70%);
+      border-radius: 50%;
+      z-index: -1;
+      animation: pulse-bg-1 14s infinite alternate;
+    }
+    
+    .landing-card::after {
+      content: '';
+      position: absolute;
+      bottom: -25%;
+      left: -15%;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(27, 94, 32, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      z-index: -1;
+      animation: pulse-bg-2 16s infinite alternate-reverse;
+    }
+    
+    @keyframes pulse-bg-1 {
+      0% { transform: scale(0.8) translate(0, 0); opacity: 0.3; }
+      100% { transform: scale(1.6) translate(-30px, 20px); opacity: 0.7; }
+    }
+    
+    @keyframes pulse-bg-2 {
+      0% { transform: scale(0.9) translate(0, 0); opacity: 0.2; }
+      100% { transform: scale(1.5) translate(20px, -30px); opacity: 0.6; }
+    }
+    
+    /* ===== HEADER ===== */
+    .hero-header {
+      text-align: center;
+      margin-bottom: 10px;
+      position: relative;
+    }
+    
+    .brand-home-physio {
+      font-size: 3.6rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      display: inline-block;
+      background: linear-gradient(135deg, #1B5E20, #43A047, #81C784);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.1;
+      margin-bottom: 4px;
+      position: relative;
+      animation: shimmer 5s infinite ease-in-out;
+      background-size: 200% 200%;
+      text-transform: uppercase;
+    }
+    
+    @keyframes shimmer {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    .brand-home-physio::after {
+      content: '⚕';
+      font-size: 2.2rem;
+      -webkit-text-fill-color: initial;
+      color: #43A047;
+      margin-right: 10px;
+      opacity: 0.5;
+      font-weight: 300;
+      display: inline-block;
+      animation: spin-star 8s linear infinite;
+    }
+    
+    .brand-home-physio::before {
+      content: '⚕';
+      font-size: 2.2rem;
+      -webkit-text-fill-color: initial;
+      color: #43A047;
+      margin-left: 10px;
+      opacity: 0.5;
+      font-weight: 300;
+      display: inline-block;
+      animation: spin-star 8s linear infinite reverse;
+    }
+    
+    @keyframes spin-star {
+      0% { transform: rotate(0deg) scale(0.9); }
+      50% { transform: rotate(180deg) scale(1.2); }
+      100% { transform: rotate(360deg) scale(0.9); }
+    }
+    
+    .sub-head {
+      font-size: 1rem;
+      color: #1B5E20;
+      background: rgba(200, 230, 201, 0.5);
+      backdrop-filter: blur(4px);
+      display: inline-block;
+      padding: 6px 22px;
+      border-radius: 60px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      border: 1px solid rgba(165, 214, 167, 0.5);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    
+    .sub-head i {
+      margin: 0 4px;
+      color: #43A047;
+    }
+    
+    /* ===== عرض السعر والخصم ===== */
+    .offer-box {
+      background: linear-gradient(135deg, rgba(76, 175, 80, 0.10), rgba(27, 94, 32, 0.04));
+      border: 2px dashed #81C784;
+      border-radius: 30px;
+      padding: 14px 18px;
+      margin: 14px 0 12px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    
+    .offer-box:hover {
+      background: rgba(76, 175, 80, 0.14);
+      transform: scale(1.01);
+    }
+    
+    .offer-box .offer-text {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #1B5E20;
+    }
+    
+    .offer-box .offer-text i {
+      color: #43A047;
+      margin: 0 6px;
+    }
+    
+    .offer-box .offer-sub {
+      font-size: 0.9rem;
+      color: #2E7D32;
+      margin-top: 4px;
+    }
+    
+    /* ===== الأزرار الرئيسية ===== */
+    .cta-primary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 12px 0 16px;
+    }
+    
+    .btn-main {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      border-radius: 60px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 10px 22px -6px rgba(46, 125, 50, 0.3);
+      border: 2px solid rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(2px);
+      letter-spacing: 0.3px;
+      min-width: 140px;
+      flex: 1 1 auto;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      background: linear-gradient(135deg, #2E7D32, #1B5E20);
+      color: white;
+      border-color: #66BB6A;
+    }
+    
+    .btn-main i {
+      transition: transform 0.3s ease;
+    }
+    
+    .btn-main::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      pointer-events: none;
+    }
+    
+    .btn-main:hover {
+      transform: scale(1.04) translateY(-3px);
+      background: linear-gradient(135deg, #1B5E20, #0D3B12);
+      box-shadow: 0 16px 34px -8px rgba(46, 125, 50, 0.5);
+    }
+    
+    .btn-main:hover::after {
+      opacity: 1;
+    }
+    
+    .btn-main:hover i {
+      transform: scale(1.2) rotate(-6deg);
+    }
+    
+    .btn-main:active {
+      transform: scale(0.96);
+      transition-duration: 0.1s;
+    }
+    
+    @keyframes pulse-green {
+      0% { box-shadow: 0 0 0 0 rgba(46, 125, 50, 0.4); }
+      70% { box-shadow: 0 0 0 14px rgba(46, 125, 50, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(46, 125, 50, 0); }
+    }
+    
+    .btn-main {
+      animation: pulse-green 2.5s infinite ease-in-out;
+    }
+    
+    .btn-main:hover {
+      animation: none;
+    }
+    
+    /* ===== محتوى غني وقيم ===== */
+    .content-section {
+      margin: 16px 0 12px;
+    }
+    
+    .content-section p {
+      font-size: 0.95rem;
+      color: #1B3A1B;
+      line-height: 1.9;
+      margin-bottom: 12px;
+      padding: 0 2px;
+    }
+    
+    .content-section strong {
+      color: #1B5E20;
+    }
+    
+    .content-section h2 {
+      font-size: 1.2rem;
+      color: #2E7D32;
+      margin: 18px 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .content-section h2 i {
+      color: #43A047;
+    }
+    
+    .content-section ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      margin: 12px 0 16px;
+    }
+    
+    .content-section ul li {
+      background: rgba(200, 230, 201, 0.2);
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      color: #1B5E20;
+      border: 1px solid rgba(165, 214, 167, 0.2);
+      transition: all 0.2s ease;
+    }
+    
+    .content-section ul li:hover {
+      background: rgba(200, 230, 201, 0.4);
+      transform: translateY(-2px);
+    }
+    
+    .content-section ul li i {
+      margin-left: 6px;
+      color: #43A047;
+    }
+    
+    /* ===== شهادات العملاء ===== */
+    .testimonials-section {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 2px solid rgba(76, 175, 80, 0.12);
+    }
+    
+    .testimonials-title {
+      text-align: center;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #2E7D32;
+      margin-bottom: 12px;
+    }
+    
+    .testimonials-title i {
+      color: #43A047;
+      margin: 0 4px;
+    }
+    
+    .testimonials-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .testimonial-item {
+      background: rgba(248, 253, 248, 0.6);
+      backdrop-filter: blur(4px);
+      padding: 12px 18px;
+      border-radius: 30px;
+      border: 1px solid rgba(165, 214, 167, 0.3);
+      font-size: 0.9rem;
+      color: #1B3A1B;
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+    
+    .testimonial-item:hover {
+      background: rgba(248, 253, 248, 0.9);
+      transform: scale(1.01);
+      border-color: rgba(76, 175, 80, 0.25);
+    }
+    
+    .testimonial-item .stars {
+      color: #F5A623;
+      margin-left: 6px;
+      letter-spacing: 2px;
+    }
+    
+    .testimonial-item .name {
+      font-weight: 700;
+      color: #2E7D32;
+    }
+    
+    /* ===== الأزرار العائمة ===== */
+    .floating-buttons {
+      position: fixed;
+      bottom: 30px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 0 20px;
+      pointer-events: none;
+      z-index: 999;
+    }
+    
+    .floating-btn {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      font-size: 2.2rem;
+      color: white;
+      text-decoration: none;
+      box-shadow: 
+        0 12px 28px rgba(46, 125, 50, 0.35),
+        0 0 0 4px rgba(255, 255, 255, 0.3);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(4px);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      animation: float-bounce 3s infinite ease-in-out;
+      background: linear-gradient(135deg, #2E7D32, #1B5E20);
+      border-color: #66BB6A;
+    }
+    
+    @keyframes float-bounce {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    
+    .floating-btn.call-float {
+      animation-delay: 0s;
+    }
+    
+    .floating-btn.whatsapp-float {
+      animation-delay: 0.5s;
+    }
+    
+    .floating-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.25) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    
+    .floating-btn:hover {
+      transform: scale(1.12) translateY(-6px);
+      animation: none;
+      background: linear-gradient(135deg, #1B5E20, #0D3B12);
+      box-shadow: 0 20px 40px rgba(46, 125, 50, 0.45), 0 0 0 4px rgba(255, 255, 255, 0.3);
+    }
+    
+    .floating-btn:hover::after {
+      opacity: 1;
+    }
+    
+    .floating-btn:active {
+      transform: scale(0.92);
+      animation: none;
+    }
+    
+    .floating-btn i {
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+      transition: transform 0.3s ease;
+    }
+    
+    .floating-btn:hover i {
+      transform: scale(1.15) rotate(-6deg);
+    }
+    
+    /* ===== أيقونات السوشيال ميديا ===== */
+    .social-section {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 2px solid rgba(76, 175, 80, 0.10);
+      text-align: center;
+    }
+    
+    .social-title {
+      font-size: 0.8rem;
+      color: #2E7D32;
+      font-weight: 600;
+      margin-bottom: 10px;
+      opacity: 0.7;
+    }
+    
+    .social-title i {
+      color: #43A047;
+      margin: 0 4px;
+    }
+    
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(200, 230, 201, 0.25);
+      color: #2E7D32;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      border: 1px solid rgba(165, 214, 167, 0.2);
+      backdrop-filter: blur(2px);
+    }
+    
+    .social-link:hover {
+      transform: translateY(-4px) scale(1.1);
+      background: rgba(76, 175, 80, 0.15);
+      border-color: #43A047;
+      box-shadow: 0 8px 20px rgba(46, 125, 50, 0.15);
+    }
+    
+    .social-link:hover .fa-instagram { color: #E1306C; }
+    .social-link:hover .fa-x-twitter { color: #000000; }
+    .social-link:hover .fa-facebook-f { color: #1877F2; }
+    .social-link:hover .fa-tiktok { color: #000000; }
+    .social-link:hover .fa-youtube { color: #FF0000; }
+    
+    /* ===== الفوتر ===== */
+    .seo-footer {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.7rem;
+      color: #2E7D32;
+      border-top: 1px solid rgba(76, 175, 80, 0.08);
+      padding-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 12px;
+      opacity: 0.8;
+      letter-spacing: 0.2px;
+    }
+    
+    .seo-footer span {
+      background: rgba(200, 230, 201, 0.12);
+      padding: 3px 12px;
+      border-radius: 30px;
+      font-weight: 500;
+      backdrop-filter: blur(2px);
+      transition: all 0.2s ease;
+      cursor: default;
+    }
+    
+    .seo-footer span:hover {
+      background: rgba(200, 230, 201, 0.3);
+      transform: translateY(-2px);
+    }
+    
+    .seo-footer i {
+      margin: 0 4px;
+      color: #43A047;
+      font-size: 0.6rem;
+    }
+    
+    .footer-links {
+      margin-top: 10px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(76, 175, 80, 0.06);
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    
+    .footer-links a {
+      color: #2E7D32;
+      text-decoration: none;
+      font-size: 0.7rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+    
+    .footer-links a:hover {
+      color: #43A047;
+      background: rgba(76, 175, 80, 0.08);
+    }
+    
+    /* ===== التجاوب ===== */
+    @media (max-width: 425px) {
+      .landing-card {
+        padding: 20px 16px 18px;
+        border-radius: 36px;
+      }
+      
+      .brand-home-physio {
+        font-size: 2.4rem;
+        letter-spacing: 2px;
+      }
+      
+      .brand-home-physio::before,
+      .brand-home-physio::after {
+        font-size: 1.4rem;
+      }
+      
+      .btn-main {
+        padding: 14px 20px;
+        font-size: 0.95rem;
+        min-width: 110px;
+      }
+      
+      .floating-btn {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+      }
+      
+      .floating-buttons {
+        gap: 30px;
+        bottom: 22px;
+      }
+      
+      .sub-head {
+        font-size: 0.8rem;
+        padding: 5px 16px;
+      }
+      
+      .content-section p {
+        font-size: 0.88rem;
+        line-height: 1.8;
+      }
+      
+      .content-section h2 {
+        font-size: 1rem;
+      }
+      
+      .content-section ul li {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+      }
+      
+      .testimonial-item {
+        font-size: 0.82rem;
+        padding: 10px 14px;
+      }
+      
+      .offer-box .offer-text {
+        font-size: 1rem;
+      }
+      
+      .offer-box .offer-sub {
+        font-size: 0.8rem;
+      }
+      
+      .social-link {
+        width: 38px;
+        height: 38px;
+        font-size: 1rem;
+      }
+      
+      .social-icons {
+        gap: 14px;
+      }
+    }
+    
+    @media (max-width: 360px) {
+      .floating-btn {
+        width: 54px;
+        height: 54px;
+        font-size: 1.6rem;
+      }
+      
+      .floating-buttons {
+        gap: 24px;
+      }
+      
+      .btn-main {
+        padding: 12px 16px;
+        font-size: 0.85rem;
+        min-width: 90px;
+      }
+      
+      .social-link {
+        width: 34px;
+        height: 34px;
+        font-size: 0.9rem;
+      }
+      
+      .social-icons {
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="landing-card" role="main">
+
+  <!-- ===== HEADER ===== -->
+  <div class="hero-header">
+    <h1 class="brand-home-physio">HOME-PHYSIO</h1>
+    <div class="sub-head">
+      <i class="fas fa-bone"></i> علاج طبيعي منزلي · الكويت <i class="fas fa-hand-holding-heart"></i>
+    </div>
+  </div>
+
+  <!-- ===== عرض الخصم ===== -->
+  <div class="offer-box">
+    <div class="offer-text">
+      <i class="fas fa-gift"></i> خصم 20% على أول جلسة <i class="fas fa-gift"></i>
+    </div>
+    <div class="offer-sub">
+      جلسة 60 دقيقة · أخصائي علاج طبيعي يصل إلى منزلك خلال 30 دقيقة
+    </div>
+  </div>
+
+  <!-- ===== الأزرار الرئيسية ===== -->
+  <div class="cta-primary">
+    <a href="tel:+96590947281" class="btn-main">
+      <i class="fas fa-phone-alt fa-fw"></i> اتصل بنا
+    </a>
+    <a href="https://wa.me/96590947281?text=أهلاً%20HOME-PHYSIO..%20أرغب%20بحجز%20جلسة%20علاج%20طبيعي" target="_blank" class="btn-main">
+      <i class="fab fa-whatsapp fa-fw"></i> واتساب
+    </a>
+  </div>
+
+  <!-- ===== محتوى غني وقيم ===== -->
+  <div class="content-section">
+
+    <p>
+      <i class="fas fa-home" style="color: #43A047; margin-left: 6px;"></i>
+      <strong>HOME-PHYSIO</strong> هي الوجهة الأولى للباحثين عن <strong>علاج طبيعي منزلي</strong> احترافي في الكويت. 
+      نقدم لك جلسات <strong>علاج فيزيائي</strong> مخصصة في منزلك، دون عناء الذهاب إلى العيادات أو المستشفيات. 
+      فريقنا مكوّن من أخصائيين علاج طبيعي معتمدين يقدمون <strong>جلسات علاجية</strong> للرجال والنساء على حد سواء، 
+      مع مراعاة الخصوصية التامة والراحة القصوى.
+    </p>
+
+    <p>
+      نؤمن بأن <strong>العلاج الطبيعي في البيت</strong> هو الحل الأمثل لمن يعاني من آلام مزمنة، أو إصابات رياضية، 
+      أو يحتاج إلى <strong>إعادة تأهيل</strong> بعد العمليات الجراحية. سواء كنت تعاني من آلام الظهر، الرقبة، 
+      أو المفاصل، فإن فريق HOME-PHYSIO جاهز لتلبية احتياجاتك في أي وقت، طوال 24 ساعة.
+    </p>
+
+    <h2><i class="fas fa-tag"></i> أنواع العلاج الطبيعي التي نقدمها</h2>
+    <ul>
+      <li><i class="fas fa-spine"></i> علاج آلام الظهر والرقبة</li>
+      <li><i class="fas fa-bone"></i> علاج خشونة المفاصل</li>
+      <li><i class="fas fa-running"></i> إعادة تأهيل الإصابات الرياضية</li>
+      <li><i class="fas fa-hand"></i> علاج متلازمة النفق الرسغي</li>
+      <li><i class="fas fa-walking"></i> علاج آلام الركبة والقدم</li>
+      <li><i class="fas fa-user-injured"></i> علاج ما بعد العمليات الجراحية</li>
+      <li><i class="fas fa-brain"></i> علاج السكتات الدماغية</li>
+      <li><i class="fas fa-child"></i> علاج طبيعي للأطفال</li>
+      <li><i class="fas fa-user-plus"></i> علاج طبيعي للمسنين</li>
+      <li><i class="fas fa-heartbeat"></i> علاج أمراض القلب والرئة</li>
+      <li><i class="fas fa-female"></i> علاج الحوض والنساء</li>
+      <li><i class="fas fa-user-md"></i> علاج جلسات التمدد والاسترخاء</li>
+    </ul>
+
+    <p>
+      نحرص على استخدام <strong>أحدث التقنيات والأجهزة العلاجية</strong> المحمولة، مثل أجهزة الموجات فوق الصوتية، 
+      والتحفيز الكهربائي العصبي العضلي (TENS)، والليزر العلاجي، لضمان أفضل النتائج في最短 وقت ممكن. 
+      جميع أدواتنا معقمة، ونلتزم بأعلى معايير النظافة والسلامة.
+    </p>
+
+    <h2><i class="fas fa-map-marker-alt"></i> مناطق التغطية في الكويت</h2>
+    <ul>
+      <li><i class="fas fa-city"></i> حولي</li>
+      <li><i class="fas fa-city"></i> السالمية</li>
+      <li><i class="fas fa-city"></i> الفروانية</li>
+      <li><i class="fas fa-city"></i> الجهراء</li>
+      <li><i class="fas fa-city"></i> الرقعي</li>
+      <li><i class="fas fa-city"></i> صباح السالم</li>
+      <li><i class="fas fa-city"></i> غرناطة</li>
+      <li><i class="fas fa-city"></i> الأفنيوز</li>
+      <li><i class="fas fa-city"></i> الكويت العاصمة</li>
+      <li><i class="fas fa-city"></i> مبارك الكبير</li>
+      <li><i class="fas fa-city"></i> الأحمدي</li>
+    </ul>
+
+    <p>
+      نغطي جميع مناطق الكويت، ونصل إليك خلال 30 دقيقة من لحظة الحجز. خدمتنا متوفرة <strong>24 ساعة</strong> طوال أيام الأسبوع، 
+      بما في ذلك العطلات الرسمية. سواء كنت في منزلك أو في فندقك، فإن فريقنا سيصل إليك بكل احترافية.
+    </p>
+
+    <h2><i class="fas fa-users"></i> علاج طبيعي للرجال والنساء</h2>
+    <p>
+      ندرك أن خصوصية العملاء هي الأولوية، لذلك نقدم فريقين منفصلين للرجال والنساء. 
+      إذا كنت تبحث عن <strong>علاج طبيعي رجالي منزلي</strong>، فلدينا أخصائيون رجال مدربون على أعلى مستوى. 
+      وإذا كنت تبحث عن <strong>علاج طبيعي نسائي منزلي</strong>، فلدينا أخصائيات نسائيات محترفات. 
+      نضمن لك تجربة آمنة ومريحة تماماً.
+    </p>
+
+    <p>
+      كما نقدم <strong>جلسات علاج طبيعي للأزواج</strong>، حيث يمكنك الاستمتاع بجلسة مزدوجة مع شريك حياتك في نفس الغرفة، 
+      مع أخصائيين منفصلين لكل منكما. هذه التجربة المميزة مثالية للمناسبات الخاصة وأعياد الميلاد.
+    </p>
+
+    <h2><i class="fas fa-percent"></i> عروضنا وأسعارنا</h2>
+    <p>
+      نقدم أسعاراً تنافسية تناسب جميع الميزانيات، مع <strong>خصم 20% على الجلسة الأولى</strong> لكل عميل جديد. 
+      كما نوفر باقات شهرية وباقات جلسات متعددة بأسعار مخفضة. جلسة <strong>العلاج الطبيعي</strong> تبدأ من 30 دقيقة، 
+      ويمكنك اختيار المدة التي تناسبك: 30، 45، 60، 90، أو 120 دقيقة.
+    </p>
+
+    <p>
+      نقدم أيضاً عروضاً خاصة للمناسبات مثل حفلات الزفاف، أعياد الميلاد، والعطلات الرسمية. 
+      تواصل معنا للحصول على عروض مخصصة تناسب احتياجاتك.
+    </p>
+
+    <h2><i class="fas fa-clock"></i> لماذا تختار HOME-PHYSIO؟</h2>
+    <ul>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> أخصائيون معتمدون وذوو خبرة</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> أحدث التقنيات والأجهزة العلاجية</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> خدمة 24 ساعة طوال الأسبوع</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> تغطية جميع مناطق الكويت</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> خصوصية تامة وفريق منفصل للرجال والنساء</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> أسعار تنافسية وعروض خاصة</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> أدوات معقمة وأجهزة محمولة</li>
+      <li><i class="fas fa-check-circle" style="color: #2E7D32;"></i> خدمة سريعة – نصل إليك خلال 30 دقيقة</li>
+    </ul>
+
+    <p>
+      <strong>HOME-PHYSIO</strong> ليست مجرد خدمة علاج طبيعي، بل هي تجربة متكاملة للعناية بصحتك الجسدية. 
+      سواء كنت تبحث عن <strong>علاج طبيعي للظهر</strong>، أو <strong>إعادة تأهيل</strong> بعد إصابة، 
+      أو <strong>علاج وقائي</strong> للحفاظ على صحتك، فإننا هنا لخدمتك.
+    </p>
+
+    <p>
+      احجز جلستك اليوم واستمتع بتجربة <strong>علاج طبيعي منزلي</strong> لا تُنسى مع HOME-PHYSIO. 
+      اتصل بنا أو راسلنا على واتساب، وسنكون سعداء بخدمتك في أي وقت.
+    </p>
+  </div>
+
+  <!-- ===== شهادات العملاء ===== -->
+  <div class="testimonials-section">
+    <div class="testimonials-title">
+      <i class="fas fa-quote-right"></i> ماذا يقول عملاؤنا <i class="fas fa-quote-left"></i>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-item">
+        <span class="stars">★★★★★</span>
+        "بفضل HOME-PHYSIO تخلصت من آلام الظهر المزمنة، فريق محترف ومتمكن." 
+        <span class="name">- محمد</span>
+      </div>
+      <div class="testimonial-item">
+        <span class="stars">★★★★★</span>
+        "علاج طبيعي منزلي ممتاز، أوصي به للجميع. نتائج ملحوظة من أول جلسة." 
+        <span class="name">- فاطمة</span>
+      </div>
+      <div class="testimonial-item">
+        <span class="stars">★★★★★</span>
+        "خدمة سريعة واحترافية، أجهزة حديثة وسعر مناسب. شكراً HOME-PHYSIO." 
+        <span class="name">- عبدالله</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== أيقونات السوشيال ميديا ===== -->
+  <div class="social-section">
+    <div class="social-title">
+      <i class="fas fa-share-alt"></i> تابعنا على منصات التواصل <i class="fas fa-share-alt"></i>
+    </div>
+    <div class="social-icons">
+      <a href="https://instagram.com/homephysio_kw" target="_blank" class="social-link" aria-label="انستجرام">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://twitter.com/homephysio_kw" target="_blank" class="social-link" aria-label="إكس">
+        <i class="fab fa-x-twitter"></i>
+      </a>
+      <a href="https://facebook.com/homephysio.kw" target="_blank" class="social-link" aria-label="فيسبوك">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://tiktok.com/@homephysio_kw" target="_blank" class="social-link" aria-label="تيك توك">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://youtube.com/@homephysio_kw" target="_blank" class="social-link" aria-label="يوتيوب">
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== الفوتر ===== -->
+  <div class="seo-footer">
+    <span><i class="fas fa-dot-circle"></i> علاج طبيعي منزلي الكويت</span>
+    <span><i class="fas fa-dot-circle"></i> علاج فيزيائي منزلي للرجال</span>
+    <span><i class="fas fa-dot-circle"></i> علاج طبيعي منزلي للنساء</span>
+    <span><i class="fas fa-dot-circle"></i> علاج طبيعي منزلي حولي</span>
+    <span><i class="fas fa-dot-circle"></i> علاج طبيعي منزلي السالمية</span>
+    <span><i class="fas fa-dot-circle"></i> أفضل علاج طبيعي بالكويت</span>
+    <span><i class="fas fa-dot-circle"></i> علاج طبيعي 24 ساعة</span>
+    <span><i class="fas fa-dot-circle"></i> HOME-PHYSIO</span>
+  </div>
+  
+  <div class="footer-links">
+    <a href="/privacy"><i class="fas fa-shield-alt"></i> سياسة الخصوصية</a>
+    <a href="/terms"><i class="fas fa-file-contract"></i> الشروط والأحكام</a>
+    <a href="/contact"><i class="fas fa-envelope"></i> اتصل بنا</a>
+  </div>
+
+</div>
+
+<!-- ===== الأزرار العائمة ===== -->
+<div class="floating-buttons" aria-hidden="true">
+  <a href="tel:+96590947281" class="floating-btn call-float" aria-label="اتصال">
+    <i class="fas fa-phone"></i>
+  </a>
+  <a href="https://wa.me/96590947281?text=مرحباً%20HOME-PHYSIO%20أريد%20حجز%20علاج%20طبيعي" target="_blank" class="floating-btn whatsapp-float" aria-label="واتساب">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+</body>
+</html>
